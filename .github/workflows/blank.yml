@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HYPER — 次世代超级跑车</title>
+  <meta name="description" content="HYPER 超级跑车：轻量、空气动力与电混合扭矩矢量，0-100km/h 2.5s。" />
+  <meta name="theme-color" content="#0b0f19" />
+  <meta property="og:title" content="HYPER — 次世代超级跑车" />
+  <meta property="og:description" content="轻量、空气动力与电混合扭矩矢量，0-100km/h 2.5s。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?q=80&w=1600&auto=format&fit=crop" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN (no build needed) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] },
+          colors: {
+            base: {
+              950: '#070a13',
+              900: '#0b0f19',
+              800: '#101826',
+              700: '#152033',
+              100: '#e6eefc'
+            },
+            prime: {
+              500: '#7dd3fc',
+              600: '#38bdf8',
+              700: '#0ea5e9'
+            }
+          },
+          boxShadow: {
+            glow: '0 0 60px rgba(56, 189, 248, 0.25)'
+          },
+          backgroundImage: {
+            grid: 'radial-gradient(circle at 1px 1px, rgba(255,255,255,.06) 1px, transparent 0)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    .backdrop-blur-6{backdrop-filter:blur(6px)}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "HYPER",
+    "brand": {"@type": "Brand", "name": "HYPER"},
+    "description": "轻量化碳纤维单体壳、主动车身空气动力与混动四驱。",
+    "image": ["https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?q=80&w=1600&auto=format&fit=crop"],
+    "category": "Supercar",
+    "offers": {"@type": "Offer", "price": "888000", "priceCurrency": "USD", "availability": "https://schema.org/PreOrder"}
+  }
+  </script>
+</head>
+<body class="bg-base-900 text-white font-sans">
+  <!-- NAV -->
+  <header class="fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between/ gap-4">
+      <a href="#home" class="flex items-center gap-3">
+        <svg class="w-9 h-9" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#0ea5e9"/>
+            </linearGradient>
+          </defs>
+          <path d="M10 52 L36 8 L62 52 L36 64 Z" fill="url(#g)"/>
+        </svg>
+        <span class="text-xl font-bold tracking-widest">HYPER</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm">
+        <a class="opacity-80 hover:opacity-100" href="#features">亮点</a>
+        <a class="opacity-80 hover:opacity-100" href="#aero">空气动力</a>
+        <a class="opacity-80 hover:opacity-100" href="#gallery">图库</a>
+        <a class="opacity-80 hover:opacity-100" href="#specs">规格</a>
+        <a class="opacity-80 hover:opacity-100" href="#contact">联系</a>
+      </nav>
+      <a href="#contact" class="hidden md:inline-flex rounded-2xl bg-prime-600 hover:bg-prime-700 px-4 py-2 font-semibold shadow-glow">预约试驾</a>
+    </div>
+    <div class="absolute inset-x-0 top-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative pt-28">
+    <div class="absolute inset-0 -z-10 opacity-40" style="background-image:radial-gradient(60% 40% at 50% 10%, rgba(56,189,248,.35), transparent 70%), radial-gradient(40% 20% at 20% 10%, rgba(14,165,233,.2), transparent 60%)"></div>
+    <div class="absolute inset-0 -z-10 bg-grid bg-[size:22px_22px]"></div>
+    <div class="mx-auto max-w-7xl px-6 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] tracking-tight">
+          次世代超级跑车
+          <span class="block text-transparent bg-clip-text bg-gradient-to-r from-prime-600 to-prime-700">HYPER</span>
+        </h1>
+        <p class="mt-6 text-base md:text-lg text-white/80 max-w-xl">碳纤维单体壳、主动空气动力、混动四驱扭矩矢量。0–100km/h 2.5s，极速 360km/h。为赛道而生，为公路而驯。</p>
+        <div class="mt-8 flex gap-4">
+          <a href="#specs" class="rounded-2xl bg-white text-base-900 px-5 py-3 font-semibold hover:opacity-90">查看参数</a>
+          <a href="#gallery" class="rounded-2xl ring-1 ring-white/30 px-5 py-3 font-semibold hover:bg-white/5">观看美图</a>
+        </div>
+        <div class="mt-10 flex items-center gap-6 text-xs text-white/70">
+          <div>0–100 km/h <span class="font-bold text-white">2.5s</span></div>
+          <div>下压力 <span class="font-bold text-white">+320 kg @ 250 km/h</span></div>
+          <div>整备质量 <span class="font-bold text-white">1,420 kg</span></div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-[16/10] rounded-3xl overflow-hidden ring-1 ring-white/10 shadow-2xl shadow-black/40">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1600&auto=format&fit=crop" alt="HYPER 超级跑车" class="w-full h-full object-cover"/>
+        </div>
+        <div class="absolute -bottom-6 left-6 right-6 md:right-auto md:w-80 rounded-2xl backdrop-blur-6 bg-white/5 ring-1 ring-white/10 p-4">
+          <p class="text-xs text-white/70">赛道测试 @ 上海国际赛车场</p>
+          <p class="text-lg font-semibold">北弯区间平均横向 G：1.78g</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-20 md:py-28 bg-base-800">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="text-3xl md:text-4xl font-bold">核心亮点</h2>
+      <p class="mt-3 text-white/70 max-w-2xl">将赛车技术带上公路，兼顾操控与舒适，每一处细节都为速度服务。</p>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <div class="rounded-3xl p-6 ring-1 ring-white/10 bg-gradient-to-b from-white/5 to-transparent">
+          <h3 class="font-semibold text-xl">碳纤维单体壳</h3>
+          <p class="mt-2 text-sm text-white/70">整车高刚性与轻量化，扭转刚度 40,000 N·m/°。</p>
+        </div>
+        <div class="rounded-3xl p-6 ring-1 ring-white/10 bg-gradient-to-b from-white/5 to-transparent">
+          <h3 class="font-semibold text-xl">混动四驱</h3>
+          <p class="mt-2 text-sm text-white/70">后中置 V8 + 前轴电机，扭矩矢量，赛道与街道一键切换。</p>
+        </div>
+        <div class="rounded-3xl p-6 ring-1 ring-white/10 bg-gradient-to-b from-white/5 to-transparent">
+          <h3 class="font-semibold text-xl">主动空气动力</h3>
+          <p class="mt-2 text-sm text-white/70">可变尾翼、底部风道与 DRS，直线更快、弯中更稳。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AERO / VIDEO -->
+  <section id="aero" class="py-20 md:py-28 relative">
+    <div class="absolute inset-0 -z-10 opacity-30" style="background-image:radial-gradient(60% 40% at 60% 0%, rgba(125,211,252,.35), transparent 70%)"></div>
+    <div class="mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div class="rounded-3xl overflow-hidden ring-1 ring-white/10">
+        <video class="w-full h-full" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop">
+          <source src="https://cdn.coverr.co/videos/coverr-supercar-accelerating-6375/1080p.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div>
+        <h2 class="text-3xl font-bold">下压力与冷却的平衡</h2>
+        <p class="mt-3 text-white/70">通过 CFD 与风洞反复迭代，HYPER 在 250 km/h 可提供 +320 kg 下压力，同时保持 0.28 Cd 的风阻系数。可变进气导流确保赛道高温工况下冷却效率。</p>
+        <ul class="mt-6 space-y-3 text-sm text-white/80">
+          <li>• DRS 模式在直道自动减阻，提升极速与能效</li>
+          <li>• 赛道模式增强前后配平，进入弯心更稳定</li>
+          <li>• 尾部扩散器与地效共振优化高速压紧</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-20 md:py-28 bg-base-800">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">官方图库</h2>
+          <p class="mt-3 text-white/70">可替换为你的实拍或渲染图。</p>
+        </div>
+        <a href="#contact" class="hidden md:inline-flex rounded-2xl ring-1 ring-white/20 px-4 py-2 hover:bg-white/5">提交媒体合作</a>
+      </div>
+      <div class="mt-10 grid gap-4 grid-cols-2 md:grid-cols-4">
+        <img class="rounded-2xl aspect-[4/3] object-cover ring-1 ring-white/10" src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=80&w=1200&auto=format&fit=crop" alt="gallery1"/>
+        <img class="rounded-2xl aspect-[4/3] object-cover ring-1 ring-white/10" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" alt="gallery2"/>
+        <img class="rounded-2xl aspect-[4/3] object-cover ring-1 ring-white/10" src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop" alt="gallery3"/>
+        <img class="rounded-2xl aspect-[4/3] object-cover ring-1 ring-white/10" src="https://images.unsplash.com/photo-1469285994282-454ceb49e63a?q=80&w=1200&auto=format&fit=crop" alt="gallery4"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section id="specs" class="py-20 md:py-28">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="text-3xl md:text-4xl font-bold">技术参数</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-3xl p-6 ring-1 ring-white/10 bg-white/5">
+          <h3 class="font-semibold">动力系统</h3>
+          <ul class="mt-3 text-sm text-white/80 space-y-2">
+            <li>后中置 4.0L V8 双涡轮 + 前轴双电机</li>
+            <li>综合功率 850 kW（1,156 PS）</li>
+            <li>综合扭矩 1,400 N·m</li>
+            <li>0–100km/h 2.5 s｜0–200km/h 6.7 s</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl p-6 ring-1 ring-white/10 bg-white/5">
+          <h3 class="font-semibold">底盘与制动</h3>
+          <ul class="mt-3 text-sm text-white/80 space-y-2">
+            <li>碳纤维单体壳＋铝合金副车架</li>
+            <li>主动车身空气动力（DRS / ALA / 地效）</li>
+            <li>碳陶瓷制动 420mm / 390mm</li>
+            <li>主动减振与后轮转向</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl p-6 ring-1 ring-white/10 bg-white/5">
+          <h3 class="font-semibold">尺寸与质量</h3>
+          <ul class="mt-3 text-sm text-white/80 space-y-2">
+            <li>长/宽/高：4650 / 2050 / 1150 mm</li>
+            <li>轴距：2720 mm</li>
+            <li>整备质量：1,420 kg</li>
+            <li>油箱容量：78 L</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" class="py-20 md:py-28 bg-base-800">
+    <div class="mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold">预约试驾 / 商务合作</h2>
+        <p class="mt-3 text-white/70">填写信息，我们会在 48 小时内与您联系。亦可发送邮件至 <a class="underline" href="mailto:press@hyper.example">press@hyper.example</a>。</p>
+        <ul class="mt-6 text-sm text-white/80 space-y-2">
+          <li>• 品牌授权与经销合作</li>
+          <li>• 赛道活动与媒体试驾</li>
+          <li>• 车辆定制与交付咨询</li>
+        </ul>
+      </div>
+      <form class="rounded-3xl p-6 ring-1 ring-white/10 bg-white/5 grid gap-4" onsubmit="submitForm(event)">
+        <div>
+          <label class="text-sm text-white/70">姓名</label>
+          <input required class="mt-1 w-full rounded-xl bg-base-900/60 ring-1 ring-white/10 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-prime-600" placeholder="张三"/>
+        </div>
+        <div>
+          <label class="text-sm text-white/70">邮箱</label>
+          <input type="email" required class="mt-1 w-full rounded-xl bg-base-900/60 ring-1 ring-white/10 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-prime-600" placeholder="you@example.com"/>
+        </div>
+        <div>
+          <label class="text-sm text-white/70">留言</label>
+          <textarea rows="4" class="mt-1 w-full rounded-xl bg-base-900/60 ring-1 ring-white/10 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-prime-600" placeholder="我想预约下周的试驾……"></textarea>
+        </div>
+        <button class="rounded-2xl bg-prime-600 hover:bg-prime-700 px-5 py-3 font-semibold shadow-glow">提交</button>
+        <p id="formHint" class="text-xs text-white/60"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10">
+    <div class="mx-auto max-w-7xl px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/60">
+      <p>© <span id="y"></span> HYPER Automotive. 保留所有权利。</p>
+      <div class="flex items-center gap-6">
+        <a class="hover:text-white" href="#features">亮点</a>
+        <a class="hover:text-white" href="#specs">参数</a>
+        <a class="hover:text-white" href="#contact">联系</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Small helpers
+    document.getElementById('y').textContent = new Date().getFullYear()
+    function submitForm(e){
+      e.preventDefault();
+      const hint = document.getElementById('formHint')
+      hint.textContent = '已收到您的信息（演示表单，无后台）。如需接入表单服务，我可以帮你添加 Formspree / Netlify Forms / Cloudflare Turnstile。'
+    }
+  </script>
+</body>
+</html>
